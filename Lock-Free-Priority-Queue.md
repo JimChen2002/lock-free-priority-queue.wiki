@@ -28,8 +28,11 @@ If we take the multidimensional list approach in the research paper, the biggest
 
 # Resources
 Fast and Lock-Free Concurrent Priority Queues for Multi-Thread Systems by Hakan Sundell and Philippas Tsigas, 2003 (for lock-free PQ)
+
 The Art of Multiprocessor Programming by Maurice Herlihy and Nir Shavit, 2008 (for fine-grained PQ)
+
 A Lock-free Priority Queue Design Based on Multi-dimensional Linked Lists by Deli Zhang and Damian Dechev, 2015 (for further investigation)
+
 A C++ Implementation of a Lock-Free Priority Queue Based on Multi-Dimensional Linked List, 2019 (for implementation reference)
 
 # Goals and Deliverables
