@@ -1,6 +1,4 @@
-# Lock Free Priority Queue
-
-# URL: TODO
+# URL: https://github.com/JimChen2002/lock-free-priority-queue/wiki#lock-free-priority-queue
 
 # Team Members
 * Mingkang Li
