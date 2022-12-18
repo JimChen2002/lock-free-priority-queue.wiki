@@ -49,6 +49,9 @@ A C++ Implementation of a Lock-Free Priority Queue Based on Multi-Dimensional Li
 # Platform choice
 We will implement different versions of the priority queue in C++ and test them on the GHC machines. If time permits, we will also try them on PSC Bridge 2 machines.
 
+# Milestone report
+[pdf of milestone report](https://docs.google.com/document/d/1fDWp5OA0RtBBY30AgT9Ay-9Lh3FZjKlWsjMKHsnw5L8/edit?usp=sharing)
+
 # Final report
 [pdf of final report](https://docs.google.com/document/d/1JIr0fGXMcFwRheXRcpKvXGzmt3IpHsbi1oE9AZl8fkQ/edit?usp=sharing)
 
