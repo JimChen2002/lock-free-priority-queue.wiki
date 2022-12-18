@@ -17,10 +17,6 @@ More concurrency should be possible by enabling processes to access the priority
 
 ![Figure 1](https://github.com/JimChen2002/lock-free-priority-queue/blob/main/img/proposal-fig1.png)
 
-Recent research uses a multidimensional list to achieve a worst-case search time of O(log N) for a key universe of size N.
-
-![Figure 2](https://github.com/JimChen2002/lock-free-priority-queue/blob/main/img/proposal-fig2.png)
-
 # The Challenge
 When implementing a lock-free priority queue with skip lists, the main challenge stems from the fact that the skip list is similar to a multi-level linked list. The upper-level nodes must be handled properly in order to insert or delete a node at the bottom, which introduces contention and limits concurrency. Improving the locality of skip lists could also be a challenge, as the nodes may not be allocated in adjacent chunks of memory.
 
@@ -52,6 +48,9 @@ A C++ Implementation of a Lock-Free Priority Queue Based on Multi-Dimensional Li
 
 # Platform choice
 We will implement different versions of the priority queue in C++ and test them on the GHC machines. If time permits, we will also try them on PSC Bridge 2 machines.
+
+# Final report
+[pdf for final report](google.com)
 
 # Schedule
 |Week|Task|
